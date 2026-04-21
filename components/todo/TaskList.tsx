@@ -40,7 +40,6 @@ export const TaskList: React.FC<TaskListProps> = ({ filter, sort, searchQuery })
         transition={{ duration: 0.3 }}
         className="flex flex-col items-center justify-center rounded-lg border border-dashed border-border bg-background px-4 py-12 text-center"
       >
-        <div className="text-4xl mb-3">✨</div>
         <h3 className="font-semibold text-foreground">No tasks found</h3>
         <p className="text-sm text-muted-foreground mt-1">
           {searchQuery
